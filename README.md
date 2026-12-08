@@ -15,6 +15,7 @@ A collection of Python implementations of bio-inspired optimization algorithms a
 | 4 | Cuckoo Search (CS) | EV Charging Station Placement |
 | 5 | Grey Wolf Optimizer (GWO) | EV Charging Station Placement |
 | 6 | Parallel Cellular Algorithm | Smart Streetlight Energy Optimization |
+| 7 | Gene Expression Algorithm (GEA) | Solar Power Generation Prediction |
 
 ## 🧠 Algorithms Covered
 
@@ -24,6 +25,7 @@ A collection of Python implementations of bio-inspired optimization algorithms a
 - **Cuckoo Search:** Metaheuristic optimization inspired by cuckoo breeding behavior and Lévy flights.
 - **Grey Wolf Optimizer:** Optimization inspired by grey wolf social hierarchy and hunting strategies.
 - **Parallel Cellular Algorithm:** Distributed optimization inspired by cellular automata and neighborhood interactions.
+- **Gene Expression Algorithm (GEA):** Evolves the best mathematical prediction equation.
 
 ## 🛠️ Technologies Used
 
